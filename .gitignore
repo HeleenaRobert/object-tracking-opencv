@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter/IPython history
+.ipynb_checkpoints/
+
+# Ignore large raw datasets, but keep demo outputs
+data/
+*.avi
+
+# VS Code settings
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment/venv
+.env
+.venv
+*.env
