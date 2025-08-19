@@ -59,7 +59,7 @@ object-tracking-opencv/
 │   └── race_car.mp4
 │ 
 ├── output/                       ← auto-saves results
-│   ├── comparison_output.mp4     (More demo videos are available in releases)        
+│   ├── comparison_output.mp4     (More demo videos are available inside this folder)        
 │   └── kcf_output.mp4
 │ 
 ├── requirements.txt
@@ -144,7 +144,7 @@ pip install -r requirements.txt
 - [KCF Demo](output/kcf_output.mp4)
 - [Comparison Demo](output/comparison_output.mp4)
 
-👉 More demo videos are available in the [Releases](https://github.com/HeleenaRobert/object-tracking-opencv/releases/tag/v1.0-demos).
+👉 More demo videos are available in the `output/` folder.
 
 ---
 
